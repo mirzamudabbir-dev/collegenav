@@ -1,0 +1,284 @@
+{
+  "nodes": [
+    {
+      "id": "entrance",
+      "name": "Main Entrance",
+      "x": 100,
+      "y": 520,
+      "type": "entrance"
+    },
+    {
+      "id": "boys_restroom",
+      "name": "Boys Restroom",
+      "x": 100,
+      "y": 440,
+      "type": "washroom"
+    },
+    {
+      "id": "seminar_hall",
+      "name": "Seminar Hall",
+      "x": 100,
+      "y": 360,
+      "type": "hall"
+    },
+    {
+      "id": "boys_hostel",
+      "name": "Boys Hostel",
+      "x": 100,
+      "y": 280,
+      "type": "hostel"
+    },
+    {
+      "id": "stairs_left",
+      "name": "Staircase (Left)",
+      "x": 100,
+      "y": 200,
+      "type": "landmark"
+    },
+    {
+      "id": "j_entrance",
+      "name": "Entrance Junction",
+      "x": 200,
+      "y": 520,
+      "type": "junction"
+    },
+    {
+      "id": "mech_lab",
+      "name": "Mech Lab",
+      "x": 280,
+      "y": 520,
+      "type": "lab"
+    },
+    {
+      "id": "civil_dept",
+      "name": "Civil Dept",
+      "x": 360,
+      "y": 520,
+      "type": "department"
+    },
+    {
+      "id": "staff_room",
+      "name": "Staff Room",
+      "x": 440,
+      "y": 520,
+      "type": "staff"
+    },
+    {
+      "id": "ug_learning_materials",
+      "name": "UG/Learning/Materials Lab",
+      "x": 550,
+      "y": 520,
+      "type": "lab"
+    },
+    {
+      "id": "j_bottom_right",
+      "name": "Bottom Right Junction",
+      "x": 660,
+      "y": 520,
+      "type": "junction"
+    },
+    {
+      "id": "court_yard",
+      "name": "Court Yard",
+      "x": 400,
+      "y": 350,
+      "type": "outdoor"
+    },
+    {
+      "id": "j_court_left",
+      "name": "Court Yard Left Junction",
+      "x": 200,
+      "y": 350,
+      "type": "junction"
+    },
+    {
+      "id": "j_court_bottom",
+      "name": "Court Yard Bottom Junction",
+      "x": 400,
+      "y": 450,
+      "type": "junction"
+    },
+    {
+      "id": "j_court_right",
+      "name": "Court Yard Right Junction",
+      "x": 600,
+      "y": 350,
+      "type": "junction"
+    },
+    {
+      "id": "hod_room",
+      "name": "HOD Room",
+      "x": 700,
+      "y": 440,
+      "type": "office"
+    },
+    {
+      "id": "up_room_banking",
+      "name": "UP Room Banking Grad",
+      "x": 700,
+      "y": 360,
+      "type": "classroom"
+    },
+    {
+      "id": "tourism",
+      "name": "Tourism",
+      "x": 700,
+      "y": 280,
+      "type": "department"
+    },
+    {
+      "id": "institute",
+      "name": "Institute",
+      "x": 700,
+      "y": 200,
+      "type": "office"
+    },
+    {
+      "id": "stairs_right",
+      "name": "Staircase (Right)",
+      "x": 700,
+      "y": 120,
+      "type": "landmark"
+    }
+  ],
+  "edges": [
+    {
+      "from": "entrance",
+      "to": "boys_restroom",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "boys_restroom",
+      "to": "seminar_hall",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "seminar_hall",
+      "to": "boys_hostel",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "boys_hostel",
+      "to": "stairs_left",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "entrance",
+      "to": "j_entrance",
+      "distance": 10,
+      "direction": "east"
+    },
+    {
+      "from": "j_entrance",
+      "to": "mech_lab",
+      "distance": 8,
+      "direction": "east"
+    },
+    {
+      "from": "mech_lab",
+      "to": "civil_dept",
+      "distance": 8,
+      "direction": "east"
+    },
+    {
+      "from": "civil_dept",
+      "to": "staff_room",
+      "distance": 8,
+      "direction": "east"
+    },
+    {
+      "from": "staff_room",
+      "to": "ug_learning_materials",
+      "distance": 11,
+      "direction": "east"
+    },
+    {
+      "from": "ug_learning_materials",
+      "to": "j_bottom_right",
+      "distance": 11,
+      "direction": "east"
+    },
+    {
+      "from": "j_entrance",
+      "to": "j_court_left",
+      "distance": 17,
+      "direction": "north"
+    },
+    {
+      "from": "j_court_left",
+      "to": "seminar_hall",
+      "distance": 10,
+      "direction": "west"
+    },
+    {
+      "from": "j_court_left",
+      "to": "court_yard",
+      "distance": 20,
+      "direction": "east"
+    },
+    {
+      "from": "court_yard",
+      "to": "j_court_bottom",
+      "distance": 10,
+      "direction": "south"
+    },
+    {
+      "from": "j_court_bottom",
+      "to": "civil_dept",
+      "distance": 7,
+      "direction": "south"
+    },
+    {
+      "from": "court_yard",
+      "to": "j_court_right",
+      "distance": 20,
+      "direction": "east"
+    },
+    {
+      "from": "j_court_right",
+      "to": "up_room_banking",
+      "distance": 10,
+      "direction": "east"
+    },
+    {
+      "from": "j_bottom_right",
+      "to": "hod_room",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "hod_room",
+      "to": "up_room_banking",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "up_room_banking",
+      "to": "tourism",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "tourism",
+      "to": "institute",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "institute",
+      "to": "stairs_right",
+      "distance": 8,
+      "direction": "north"
+    },
+    {
+      "from": "j_court_right",
+      "to": "j_bottom_right",
+      "distance": 17,
+      "direction": "south"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ground Floor Campus Navigation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🎓 Ground Floor Campus Navigator</h1>
+            <p class="subtitle">Simple Step-by-Step Directions</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel: Map Display -->
+            <div class="map-section">
+                <h2>Campus Ground Floor Map</h2>
+                <div class="map-container">
+                    <!-- Canvas for drawing the path will overlay the map -->
+                    <canvas id="mapCanvas"></canvas>
+                </div>
+                <div class="legend">
+                    <span class="legend-item"><span class="dot start"></span> Start</span>
+                    <span class="legend-item"><span class="dot end"></span> Destination</span>
+                    <span class="legend-item"><span class="line-sample"></span> Your Path</span>
+                </div>
+            </div>
+
+            <!-- Right Panel: Controls and Directions -->
+            <div class="controls-section">
+                <div class="card">
+                    <h2>Plan Your Route</h2>
+                    
+                    <!-- Start Location Selector -->
+                    <div class="form-group">
+                        <label for="startLocation">Starting Point:</label>
+                        <select id="startLocation" class="location-select">
+                            <option value="entrance">Main Entrance (Default)</option>
+                        </select>
+                    </div>
+
+                    <!-- Destination Selector -->
+                    <div class="form-group">
+                        <label for="destination">Where do you want to go?</label>
+                        <select id="destination" class="location-select">
+                            <option value="">-- Select Destination --</option>
+                        </select>
+                    </div>
+
+                    <!-- Get Directions Button -->
+                    <button id="getDirectionsBtn" class="btn-primary">
+                        🧭 Get Directions
+                    </button>
+                </div>
+
+                <!-- Directions Display -->
+                <div class="card directions-card" id="directionsCard">
+                    <h2>Step-by-Step Directions</h2>
+                    <div id="directionsOutput" class="directions-output">
+                        <p class="placeholder-text">
+                            👆 Select a destination above to get directions
+                        </p>
+                    </div>
+                    <div id="routeInfo" class="route-info"></div>
+                </div>
+
+                <!-- Information Notice -->
+                <div class="info-notice">
+                    <strong>ℹ️ Important:</strong>
+                    <ul>
+                        <li>Navigation works only on the ground floor</li>
+                        <li>Directions based on predefined map (no GPS tracking)</li>
+                        <li>Follow the highlighted path on the map</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
